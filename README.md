@@ -7,9 +7,9 @@ The Raspberry Pi node description — what a Pi host node carries, by subsystem,
 | | |
 |---|---|
 | **Recipe** | none — data, not a container: other stacks read it or copy it in |
-| **Source** | `SRC/` (this repository — https://github.com/LikeDotAudio/APK.plugin.vendors.PI.git) — no crate |
+| **Source** | `SRC/` (this repository — https://github.com/LikeDotAudio/APK.plugin.vendors.PI.git) — with its reader crate `apkaudio-data-pi` (`SRC/Cargo.toml`, `SRC/build.rs`, `SRC/src/`), its own workspace, in no image |
 | **Manifests** | `SRC/PI.json` (the host) · one `<DOMAIN>/<DOMAIN>.json` per domain · one `<DOMAIN>/<Module>/<Module>.json` per module — 18 domains (API, AUDIO, BROKER, DATABASE, DIAGNOSTICS, DISCOVERY, FLEET, GATEWAY, GPIO, HOST, IDENTITY, NETWORK, ORCHESTRATOR LINK, SECURITY, STORAGE, TIME, VIDEO, WEB), 120 modules, 139 files |
-| **Used by** | reference data; nothing builds it and no code in the tree opens it by path |
+| **Used by** | only its reader crate: `cd SRC && cargo test` compiles all 139 files in and refuses one that is not a single `OcaBin` named after its file, whose topic is not under `APK.audio/System/BareMetal/PI/{host}` or repeats another's, or whose widget topics leave its own; `cargo run` prints `path  topic  interface` |
 
 Was `Vendors/PI/` in the retired VENDORS repository.
 
@@ -17,11 +17,12 @@ Was `Vendors/PI/` in the retired VENDORS repository.
 
 ```bash
 python3 -c 'import json,glob; [json.load(open(f)) for f in glob.glob("SRC/**/*.json", recursive=True)]'   # every manifest parses, 2026-10-30
+(cd SRC && cargo test)    # the reader: all 139 read and checked, 2026-10-30
 ```
 
 ## Philosophy
 
-- **Data, not a container.** No `Docker/`, no crate, nothing runs.
+- **Data, not a container.** No `Docker/`; the reader crate is the only code.
 - **One folder per thing.** Domain folder → module folder → one JSON named after its folder, the same `OcaBin` / `OcaBlock` shape as `DATA.ESP32`, so a Pi and an ESP32 read the same way (`SRC/AUDIO/AES67 Receiver/…`).
 - **Every module names its interface and topic** in its `Identity` block, as in `DATA.ESP32`.
 

@@ -2,7 +2,7 @@
 
 ← [Wiki home](../README.md)
 
-The Raspberry Pi host node description, AES70-shaped, 139 JSON files. No code.
+The Raspberry Pi host node description, AES70-shaped, 139 JSON files, and the crate `apkaudio-data-pi` (`build.rs`, `src/`) that reads and checks them.
 
 ```
 SRC/PI.json                            the host (one OcaBin)
