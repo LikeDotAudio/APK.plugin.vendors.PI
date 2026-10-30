@@ -1,5 +1,7 @@
 # DATA.PI
 
+**Wiki:** [Documentation/README.md](Documentation/README.md) — principles, architecture, delivery.
+
 The Raspberry Pi node description — what a Pi host node carries, by subsystem, written as AES70-shaped frames.
 
 | | |
