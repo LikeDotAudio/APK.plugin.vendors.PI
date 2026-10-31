@@ -1,6 +1,8 @@
 {
   "Bridge_to_Cloud": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🌉 Selective upstream bridging to a remote broker — mirror what matters, keep the firehose local."
     },

@@ -1,6 +1,8 @@
 {
   "Fan_and_Thermal_Control": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🌬️ PWM fan curves driven by SoC and rack temperature. A throttled Pi is a lying Pi."
     },

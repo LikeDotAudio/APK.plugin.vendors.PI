@@ -1,6 +1,8 @@
 {
   "DIAGNOSTICS": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🩺 The host explaining itself, and the fleet through it."
     },

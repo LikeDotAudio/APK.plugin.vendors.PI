@@ -1,6 +1,8 @@
 {
   "Resource_Monitor": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📊 CPU, memory, disk, and IO pressure, published like any other telemetry."
     },

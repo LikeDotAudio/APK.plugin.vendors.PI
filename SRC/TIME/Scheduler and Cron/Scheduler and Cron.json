@@ -1,6 +1,8 @@
 {
   "Scheduler_and_Cron": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📅 Rollups, backups, self-tests, and reports on a schedule the host owns."
     },

@@ -1,6 +1,8 @@
 {
   "Watchdog_and_Auto_Restart": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🐕 Hardware watchdog plus per-service health probes, so an unattended host in a locked rack heals itself."
     },

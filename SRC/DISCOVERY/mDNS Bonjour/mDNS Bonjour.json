@@ -1,6 +1,8 @@
 {
   "mDNS_Bonjour": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🍎 Sweep `_services._dns-sd._udp` for everything advertising itself, including APK nodes."
     },

@@ -1,6 +1,8 @@
 {
   "REST_Endpoints": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🛣️ Resource-shaped access to nodes, telemetry, and commands."
     },

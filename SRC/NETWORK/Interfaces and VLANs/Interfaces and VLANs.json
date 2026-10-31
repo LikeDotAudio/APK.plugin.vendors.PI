@@ -1,6 +1,8 @@
 {
   "Interfaces_and_VLANs": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🧵 Multiple NICs, tagged VLANs, and separation of control from media traffic."
     },

@@ -1,6 +1,8 @@
 {
   "ESP_NOW_Bridge": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🕷️ A Pi with an ESP32 co-processor relays infrastructure-free mesh traffic onto the broker."
     },

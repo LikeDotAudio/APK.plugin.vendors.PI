@@ -1,6 +1,8 @@
 {
   "Node_Registry": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📚 Every node's identity, role, location, firmware, and last-seen — the single answer to \"what is out there\"."
     },

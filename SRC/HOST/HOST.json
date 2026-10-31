@@ -1,6 +1,8 @@
 {
   "HOST": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🏠 The Pi's day job: be a small, boring, always-on Linux server that the ESP32 fleet and APK.audio can both lean on. Everything else in this tree assumes this layer is solid."
     },

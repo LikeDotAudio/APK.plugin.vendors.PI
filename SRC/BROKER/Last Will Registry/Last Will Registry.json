@@ -1,6 +1,8 @@
 {
   "Last_Will_Registry": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "⚰️ Collect and act on every node's Last Will, turning silent death into an actionable alarm."
     },

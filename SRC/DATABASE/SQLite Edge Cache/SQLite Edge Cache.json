@@ -1,6 +1,8 @@
 {
   "SQLite_Edge_Cache": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📇 Local write-ahead buffer so telemetry survives a MariaDB outage and backfills on reconnect."
     },

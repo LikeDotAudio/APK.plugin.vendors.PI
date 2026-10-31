@@ -1,6 +1,8 @@
 {
   "Log_Rotation": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🧻 Bounded logs, compressed and expired, so a chatty service cannot fill the root filesystem."
     },

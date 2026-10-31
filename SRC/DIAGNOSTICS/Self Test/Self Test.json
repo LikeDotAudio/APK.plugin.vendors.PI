@@ -1,6 +1,8 @@
 {
   "Self_Test": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "✅ One command that exercises broker, database, network, audio, and GPIO and prints a verdict."
     },

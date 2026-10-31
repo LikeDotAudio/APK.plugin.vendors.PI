@@ -1,6 +1,8 @@
 {
   "DNS_Resolver": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📖 Local names for local things, including the broker, so nodes never hardcode an IP."
     },

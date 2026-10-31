@@ -1,6 +1,8 @@
 {
   "HDMI_Output": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📺 Wall displays, confidence monitors, and signage from the rack."
     },

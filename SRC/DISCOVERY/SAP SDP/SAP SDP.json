@@ -1,6 +1,8 @@
 {
   "SAP_SDP": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📡 Session announcements for AES67 and ST 2110 streams on the wire."
     },

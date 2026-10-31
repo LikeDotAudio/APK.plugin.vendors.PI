@@ -1,6 +1,8 @@
 {
   "Filesystem_Layout": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🗂️ Where config, state, logs, and captures live — and which of them survive a reimage. Read-only root is the goal."
     },

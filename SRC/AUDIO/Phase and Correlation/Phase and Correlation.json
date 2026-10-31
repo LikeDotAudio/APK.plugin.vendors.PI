@@ -1,6 +1,8 @@
 {
   "Phase_and_Correlation": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔄 Stereo correlation and phase, the cheapest way to catch a swapped or lifted leg."
     },

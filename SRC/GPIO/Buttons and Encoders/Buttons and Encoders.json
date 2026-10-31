@@ -1,6 +1,8 @@
 {
   "Buttons_and_Encoders": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎠 Physical controls on the host itself — a panel-mounted Pi is a control surface."
     },

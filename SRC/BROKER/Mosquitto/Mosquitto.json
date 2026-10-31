@@ -1,6 +1,8 @@
 {
   "Mosquitto": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🦟 The local broker: persistence, QoS, retained state, and a listener the fleet can reach even with no internet."
     },

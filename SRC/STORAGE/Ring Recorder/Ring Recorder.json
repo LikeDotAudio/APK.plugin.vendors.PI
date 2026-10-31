@@ -1,6 +1,8 @@
 {
   "Ring_Recorder": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔄 Fixed-footprint continuous capture of audio, packets, or metrics."
     },

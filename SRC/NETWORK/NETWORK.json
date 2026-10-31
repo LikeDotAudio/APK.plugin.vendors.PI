@@ -1,6 +1,8 @@
 {
   "NETWORK": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🌐 The Pi as a network citizen and, when needed, a network provider."
     },

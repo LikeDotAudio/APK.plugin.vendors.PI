@@ -1,6 +1,8 @@
 {
   "API": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🧾 The programmable surface APK.audio and third parties talk to."
     },

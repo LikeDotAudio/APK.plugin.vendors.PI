@@ -1,6 +1,8 @@
 {
   "SSDP_UPnP": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📺 Consumer and AV devices that announce over SSDP."
     },

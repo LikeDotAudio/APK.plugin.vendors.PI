@@ -1,6 +1,8 @@
 {
   "WebSocket_Feed": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "⚡ Live push of telemetry and events to browsers and desks."
     },

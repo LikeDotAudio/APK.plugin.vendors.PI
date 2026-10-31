@@ -1,6 +1,8 @@
 {
   "Auth_Tokens": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎟️ Scoped API tokens with expiry — read-only for dashboards, write for controllers."
     },

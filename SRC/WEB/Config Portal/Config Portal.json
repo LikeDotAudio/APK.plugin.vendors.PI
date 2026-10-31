@@ -1,6 +1,8 @@
 {
   "Config_Portal": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🧭 Web configuration for the host and, through it, for every node it parents."
     },

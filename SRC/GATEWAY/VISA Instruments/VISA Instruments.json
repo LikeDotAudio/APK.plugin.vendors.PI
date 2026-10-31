@@ -1,6 +1,8 @@
 {
   "VISA_Instruments": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔬 Bench instruments over LXI/USBTMC, matching the visa_manager and the Lab_Instruments discovery frames."
     },

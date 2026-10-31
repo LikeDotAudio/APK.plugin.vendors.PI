@@ -1,6 +1,8 @@
 {
   "TLS_Certificates": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📜 Internal CA and per-host certs for broker, API, and web — real TLS, not self-signed warnings."
     },

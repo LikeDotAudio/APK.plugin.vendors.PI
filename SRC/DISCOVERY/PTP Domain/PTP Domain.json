@@ -1,6 +1,8 @@
 {
   "PTP_Domain": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "⏱️ Who is grandmaster, what domain, what offset — the clock topology as data."
     },

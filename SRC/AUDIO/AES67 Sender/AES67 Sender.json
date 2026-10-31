@@ -1,6 +1,8 @@
 {
   "AES67_Sender": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📤 Originate a compliant stream — a test-tone source that lives permanently in the plant."
     },

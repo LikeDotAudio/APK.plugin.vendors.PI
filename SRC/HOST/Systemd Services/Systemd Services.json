@@ -1,6 +1,8 @@
 {
   "Systemd_Services": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎛️ Every APK process as a supervised unit with restart policy, dependency ordering, and journald logging. No screen sessions, no nohup."
     },

@@ -1,6 +1,8 @@
 {
   "Topic_ACL": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🚧 Per-node credentials and topic permissions, so a compromised sensor cannot command a relay."
     },

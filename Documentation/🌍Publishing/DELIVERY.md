@@ -2,6 +2,16 @@
 
 ← [Wiki home](../README.md)
 
-Not built, not baked into any image, not served; reference data read from a checkout. Its reader is the crate in `SRC/` (own workspace): `cd SRC && cargo test` reads and checks all 139. Smoke: `python3 .apk.scripts/smoke.py PODS/POD.THICK/DATA/DATA.PI` (root; repo pushed) — [SMOKE.md](../%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md).
+Not built, not baked into any image, not served; reference data read from a checkout. Its reader is the crate in `SRC/` (own workspace): `cd SRC && cargo test` reads and checks every manifest and the layout. Smoke: `python3 .apk.scripts/smoke.py PODS/POD.THICK/DATA/DATA.PI` (root; repo pushed) — [SMOKE.md](../%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md).
 
 **Not automated:** no CI runs the reader, no service consumes the files, no live URL.
+
+## Delivered from the 2026-10-30 audit
+
+- **One shared reader** — `build.rs` + `src/lib.rs` call `apkaudio-ocabin` (DATA.ESP32 `SRC/ocabin`, by `rev`); this crate names only `TREE` (`PI`, `{host}`), and now also validates every topic through the contract (`topics::parse`, root from `topics::baremetal("PI", [])`) — all 139 pass. Verified: `cd SRC && cargo test --locked` (2 pass; local patch → local ocabin + contracts 0.2.0) and the root lane `.apk.scripts/check.sh data-readers`; a standalone copy with no patch builds against `sdk-v0.5` and passes.
+- **Orphan ARP sweep retired** — `SRC/DISCOVERY/ARP and Ping Sweep/arp_and_ping_sweep.py` deleted (git history keeps it; PLUGIN.PING owns ARP/echo discovery). The manifest stays, `phase: planned`; the layout check now refuses any stray non-JSON file in a folder.
+- **Implementation status per manifest** — every manifest carries `"phase": "planned"` (`live` must name `implemented_by`); test `declared_not_served` fails the day one goes live without a publisher.
+- **schema_version and no hand-kept count** — `schema_version: 1` in every manifest (reader refuses others); `EXPECTED_FILES = 139` replaced by the layout check; README no longer pins a count; crate 0.2.0.
+- **CI as one local command** — `cd SRC && cargo test --locked`, run by the root lane `.apk.scripts/check.sh data-readers`.
+- **DA-04 README part** — "Used by" now says "No runtime consumer — declaration-only"; the consumer itself waits on a handoff.
+- **CC-02** — the marker is `phase`, not `status`; `check_state_words.py` 0 findings.

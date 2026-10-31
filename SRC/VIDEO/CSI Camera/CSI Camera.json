@@ -1,6 +1,8 @@
 {
   "CSI_Camera": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📷 A camera on the rack door or the studio — presence, tally confirmation, and evidence."
     },

@@ -1,6 +1,8 @@
 {
   "Boot_and_Provisioning": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🥾 First-boot bring-up: hostname, keys, network, role. A Pi should go from blank card to enrolled host with no keyboard attached."
     },

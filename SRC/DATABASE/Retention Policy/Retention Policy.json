@@ -1,6 +1,8 @@
 {
   "Retention_Policy": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🧹 What gets kept and for how long — the config already carries log_retention_days."
     },

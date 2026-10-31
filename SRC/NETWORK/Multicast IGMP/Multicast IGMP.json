@@ -1,6 +1,8 @@
 {
   "Multicast_IGMP": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🌿 Group membership, querier status, and snooping behaviour — the thing that breaks AES67 first."
     },

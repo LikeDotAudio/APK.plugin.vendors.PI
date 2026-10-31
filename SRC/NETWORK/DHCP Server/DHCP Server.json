@@ -1,6 +1,8 @@
 {
   "DHCP_Server": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📋 Address service for an isolated node network the Pi owns outright."
     },

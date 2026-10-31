@@ -1,6 +1,8 @@
 {
   "Snapshot_Images": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📀 Golden images and per-host restore points for a fast rebuild after a card failure."
     },

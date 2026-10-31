@@ -1,6 +1,8 @@
 {
   "Frame_Grab": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📸 Periodic stills for a visual log of what a display was actually showing."
     },

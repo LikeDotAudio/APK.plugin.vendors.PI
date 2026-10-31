@@ -1,6 +1,8 @@
 {
   "Firmware_Build_Farm": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🏗️ PlatformIO builds on the host, so a Pi in the rack can rebuild and reflash a node with no laptop present."
     },

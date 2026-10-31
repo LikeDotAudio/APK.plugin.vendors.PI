@@ -1,6 +1,8 @@
 {
   "AES67_Receiver": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📥 Join multicast audio streams and turn them into local PCM for measurement or monitoring."
     },

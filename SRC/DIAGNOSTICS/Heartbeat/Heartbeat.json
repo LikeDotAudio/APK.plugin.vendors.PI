@@ -1,6 +1,8 @@
 {
   "Heartbeat": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "💓 The host's own liveness to APK.audio, with a Last Will if it dies."
     },

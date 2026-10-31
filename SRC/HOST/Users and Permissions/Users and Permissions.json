@@ -1,6 +1,8 @@
 {
   "Users_and_Permissions": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "👥 Service accounts, group membership for gpio/audio/dialout, and no daemon running as root that does not have to."
     },

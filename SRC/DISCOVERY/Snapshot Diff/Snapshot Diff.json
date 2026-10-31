@@ -1,6 +1,8 @@
 {
   "Snapshot_Diff": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📸 Compare today's discovery to yesterday's — new devices, missing devices, changed identities."
     },

@@ -1,6 +1,8 @@
 {
   "STORAGE": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "💽 Bytes that outlive the process."
     },

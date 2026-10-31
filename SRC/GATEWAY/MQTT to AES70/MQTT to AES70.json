@@ -1,6 +1,8 @@
 {
   "MQTT_to_AES70": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎚️ OCA/AES70 device control mapped onto topics — matches the aes70_manager already in config.ini."
     },

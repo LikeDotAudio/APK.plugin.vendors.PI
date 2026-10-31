@@ -1,6 +1,8 @@
 {
   "NeoPixels": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🌈 Status lighting driven from the Pi where an ESP32 would be overkill."
     },

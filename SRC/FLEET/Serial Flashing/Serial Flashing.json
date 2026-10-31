@@ -1,6 +1,8 @@
 {
   "Serial_Flashing": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔥 USB-attached recovery flashing for nodes that have bricked their OTA partition."
     },

@@ -1,6 +1,8 @@
 {
   "VPN_Tunnel": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔐 Encrypted remote access for support without exposing anything to the internet."
     },

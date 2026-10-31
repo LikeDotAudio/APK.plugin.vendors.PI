@@ -1,6 +1,8 @@
 {
   "MQTT_to_MIDI": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎹 Expose fleet state as MIDI CC and notes, and accept MIDI as control input."
     },

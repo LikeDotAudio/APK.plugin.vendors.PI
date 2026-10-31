@@ -1,6 +1,8 @@
 {
   "Art_Net_and_sACN": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎭 Lighting universes in and out; tally, cue, and colour as first-class plant state."
     },

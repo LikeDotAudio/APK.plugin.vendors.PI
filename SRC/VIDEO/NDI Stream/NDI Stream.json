@@ -1,6 +1,8 @@
 {
   "NDI_Stream": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🌊 Low-friction IP video in and out for monitoring and multiviewers."
     },

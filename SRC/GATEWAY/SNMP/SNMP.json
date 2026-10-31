@@ -1,6 +1,8 @@
 {
   "SNMP": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📇 Poll legacy devices and expose the fleet as a MIB to the facility's existing NMS."
     },

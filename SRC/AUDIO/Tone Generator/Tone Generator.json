@@ -1,6 +1,8 @@
 {
   "Tone_Generator": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎼 Sine, sweep, and noise generation for line-up and for proving a path end to end."
     },

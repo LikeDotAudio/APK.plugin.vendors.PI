@@ -1,6 +1,8 @@
 {
   "Config_Push": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📤 Change a threshold on forty nodes at once, with acknowledgement and drift detection."
     },

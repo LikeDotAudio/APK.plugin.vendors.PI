@@ -1,6 +1,8 @@
 {
   "Link_Redundancy": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔗 Bonded or failover interfaces for hosts that must not drop off the bus."
     },

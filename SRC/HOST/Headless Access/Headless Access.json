@@ -1,6 +1,8 @@
 {
   "Headless_Access": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔭 Getting in without a monitor: SSH, serial console on the header, and a recovery path when the network is wrong."
     },

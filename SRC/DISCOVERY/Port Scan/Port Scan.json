@@ -1,6 +1,8 @@
 {
   "Port_Scan": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🚪 Service fingerprinting for devices that advertise nothing at all."
     },

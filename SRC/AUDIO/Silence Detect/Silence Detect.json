@@ -1,6 +1,8 @@
 {
   "Silence_Detect": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🤫 Dead-air detection with hold and hysteresis, per channel, alarmed onto MQTT."
     },

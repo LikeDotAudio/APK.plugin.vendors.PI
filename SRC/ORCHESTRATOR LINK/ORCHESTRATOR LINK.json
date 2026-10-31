@@ -1,6 +1,8 @@
 {
   "ORCHESTRATOR_LINK": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🧠 The seam between this host and the APK.audio kernel upstream."
     },

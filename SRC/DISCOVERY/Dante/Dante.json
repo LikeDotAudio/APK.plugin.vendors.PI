@@ -1,6 +1,8 @@
 {
   "Dante": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎛️ Conductor-visible devices, channel counts, and subscriptions where the network exposes them."
     },

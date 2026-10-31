@@ -1,6 +1,8 @@
 {
   "Signage_Player": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🖼️ Scheduled playback of slates, schedules, and status boards."
     },

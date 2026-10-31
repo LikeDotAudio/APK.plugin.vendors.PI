@@ -1,6 +1,8 @@
 {
   "Fail2ban": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🚫 Rate-limit and ban brute force against SSH and the API."
     },

@@ -1,6 +1,8 @@
 {
   "Gui_Frame_Feed": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🖼️ Emit the discovery JSON the Gui_Frames under 0_discovered render from."
     },

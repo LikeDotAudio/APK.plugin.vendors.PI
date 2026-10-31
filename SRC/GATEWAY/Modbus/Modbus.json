@@ -1,6 +1,8 @@
 {
   "Modbus": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🏭 Talk to building management, UPS, and HVAC gear on their own terms."
     },

@@ -1,6 +1,8 @@
 {
   "Remote_Support_Tunnel": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🛟 On-demand outbound tunnel for support, off by default and logged when used."
     },

@@ -1,6 +1,8 @@
 {
   "Dashboard": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📊 Live plant overview — nodes, levels, alarms — served locally with no cloud dependency."
     },

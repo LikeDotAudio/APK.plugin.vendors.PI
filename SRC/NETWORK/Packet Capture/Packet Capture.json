@@ -1,6 +1,8 @@
 {
   "Packet_Capture": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔬 Targeted, ring-buffered capture for when the audio problem is actually a network problem."
     },

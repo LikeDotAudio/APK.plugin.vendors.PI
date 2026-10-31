@@ -1,6 +1,8 @@
 {
   "Reverse_Proxy": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔀 One TLS front door mapping to every internal service and container."
     },

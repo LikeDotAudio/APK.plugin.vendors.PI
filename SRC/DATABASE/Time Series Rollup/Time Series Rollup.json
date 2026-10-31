@@ -1,6 +1,8 @@
 {
   "Time_Series_Rollup": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📉 Downsample raw samples into minute/hour/day aggregates — keep years of trend without keeping years of rows."
     },

@@ -1,6 +1,8 @@
 {
   "MariaDB": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🐬 The durable store for telemetry, events, and device records, shared with the APK.audio stack."
     },

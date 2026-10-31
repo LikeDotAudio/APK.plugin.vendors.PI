@@ -1,6 +1,8 @@
 {
   "Schema_Migrations": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🧬 Versioned, forward-only schema changes so a fleet of hosts stays consistent."
     },

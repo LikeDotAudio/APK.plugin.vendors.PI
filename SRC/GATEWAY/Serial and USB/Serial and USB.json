@@ -1,6 +1,8 @@
 {
   "Serial_and_USB": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔌 RS-232/RS-485 and USB devices bridged onto MQTT — the escape hatch for gear from 1996."
     },

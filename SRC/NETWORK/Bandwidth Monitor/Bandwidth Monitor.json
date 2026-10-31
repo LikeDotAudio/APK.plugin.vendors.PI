@@ -1,6 +1,8 @@
 {
   "Bandwidth_Monitor": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📶 Per-interface and per-stream throughput, so a multicast flood is visible before it is audible."
     },

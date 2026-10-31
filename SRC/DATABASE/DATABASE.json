@@ -1,6 +1,8 @@
 {
   "DATABASE": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🗃️ Turning a stream of messages into history you can query."
     },

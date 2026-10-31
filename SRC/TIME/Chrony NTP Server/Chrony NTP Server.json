@@ -1,6 +1,8 @@
 {
   "Chrony_NTP_Server": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🕰️ Serve NTP to the ESP32 fleet so every timestamp in the building agrees."
     },

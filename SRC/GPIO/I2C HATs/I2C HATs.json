@@ -1,6 +1,8 @@
 {
   "I2C_HATs": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎩 Sensor and expander HATs sharing the header bus, with an address map per host."
     },

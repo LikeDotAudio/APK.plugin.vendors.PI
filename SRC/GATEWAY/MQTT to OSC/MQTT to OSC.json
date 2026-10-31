@@ -1,6 +1,8 @@
 {
   "MQTT_to_OSC": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎯 Bidirectional bridge to show-control desks and DAWs."
     },

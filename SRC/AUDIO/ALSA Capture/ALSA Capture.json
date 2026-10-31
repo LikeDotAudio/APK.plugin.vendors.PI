@@ -1,6 +1,8 @@
 {
   "ALSA_Capture": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎙️ Local capture from USB or HAT interfaces, the raw material for every measurement below."
     },

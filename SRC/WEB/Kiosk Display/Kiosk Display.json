@@ -1,6 +1,8 @@
 {
   "Kiosk_Display": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📺 Full-screen browser on the HDMI output, for a wall panel that never needs a mouse."
     },

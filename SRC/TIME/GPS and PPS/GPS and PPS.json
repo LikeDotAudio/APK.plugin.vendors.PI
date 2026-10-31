@@ -1,6 +1,8 @@
 {
   "GPS_and_PPS": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🛰️ A disciplined reference from a GNSS head with pulse-per-second on a GPIO pin."
     },

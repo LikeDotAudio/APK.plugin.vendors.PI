@@ -1,6 +1,8 @@
 {
   "PTP_ptp4l": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎯 Participate in or serve the PTP domain; discipline the system clock from it."
     },

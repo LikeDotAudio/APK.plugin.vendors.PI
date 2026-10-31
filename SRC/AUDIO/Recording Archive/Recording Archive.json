@@ -1,6 +1,8 @@
 {
   "Recording_Archive": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎞️ Continuous rolling capture with a retrievable window — the logger you wish you had after the fact."
     },

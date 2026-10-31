@@ -1,6 +1,8 @@
 {
   "OpenAPI_Contract": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📐 A machine-readable contract, so the frontend and any integrator build against the same truth."
     },

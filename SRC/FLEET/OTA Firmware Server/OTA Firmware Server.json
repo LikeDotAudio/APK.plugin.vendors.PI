@@ -1,6 +1,8 @@
 {
   "OTA_Firmware_Server": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🚚 Hosts signed images and version manifests; nodes pull from here, not from the internet."
     },

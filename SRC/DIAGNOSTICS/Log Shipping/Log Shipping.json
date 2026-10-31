@@ -1,6 +1,8 @@
 {
   "Log_Shipping": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📮 Aggregate node syslog and host journals into one searchable place."
     },

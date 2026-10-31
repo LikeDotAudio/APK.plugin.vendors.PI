@@ -1,6 +1,8 @@
 {
   "APK_audio_Bridge": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🌉 Publish host and fleet state into the shapes APK.audio already expects."
     },

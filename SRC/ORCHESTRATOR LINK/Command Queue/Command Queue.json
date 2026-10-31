@@ -1,6 +1,8 @@
 {
   "Command_Queue": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📥 Durable, acknowledged commands downward to nodes, with retry and result reporting."
     },

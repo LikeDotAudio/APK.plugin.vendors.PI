@@ -1,6 +1,8 @@
 {
   "Loudness_EBU_R128": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📊 Integrated, short-term, and momentary loudness with true-peak — compliance logging, not vibes."
     },

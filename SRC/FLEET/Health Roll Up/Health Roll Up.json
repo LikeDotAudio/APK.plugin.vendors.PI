@@ -1,6 +1,8 @@
 {
   "Health_Roll_Up": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "❤️‍🩹 Aggregate every heartbeat into one rack-level and site-level health verdict."
     },

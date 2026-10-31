@@ -1,6 +1,8 @@
 {
   "Static_Asset_Server": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🗄️ Serve the APK.audio frontend, firmware images, and documentation from the rack."
     },

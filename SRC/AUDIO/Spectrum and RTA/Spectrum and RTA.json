@@ -1,6 +1,8 @@
 {
   "Spectrum_and_RTA": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🌈 FFT analysis and real-time spectrum, published as data for the APK.audio frontend to draw."
     },

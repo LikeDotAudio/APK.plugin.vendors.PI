@@ -1,6 +1,8 @@
 {
   "USB_and_SSD": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "💿 Move write-heavy workloads off the SD card before it wears out. It will wear out."
     },

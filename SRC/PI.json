@@ -1,6 +1,8 @@
 {
   "PI": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🍓 The host itself — eighteen domains and 120 modules, each declaring its interface, its topic and its telemetry table."
     },

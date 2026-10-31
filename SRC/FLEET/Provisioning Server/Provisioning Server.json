@@ -1,6 +1,8 @@
 {
   "Provisioning_Server": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎁 Hands a freshly flashed node its name, credentials, broker address, and role on first contact."
     },

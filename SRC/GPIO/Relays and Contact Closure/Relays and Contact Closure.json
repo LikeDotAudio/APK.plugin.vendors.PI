@@ -1,6 +1,8 @@
 {
   "Relays_and_Contact_Closure": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔀 GPI/GPO for legacy tally, mute, and interlock circuits."
     },

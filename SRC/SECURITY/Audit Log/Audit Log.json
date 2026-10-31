@@ -1,6 +1,8 @@
 {
   "Audit_Log": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📔 Who logged in, what changed, what was commanded — append-only and shipped off-host."
     },

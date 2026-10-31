@@ -1,6 +1,8 @@
 {
   "SECURITY": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🔐 A Pi in a rack with a relay board is physical access wearing a network stack."
     },

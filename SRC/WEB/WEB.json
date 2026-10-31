@@ -1,6 +1,8 @@
 {
   "WEB": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🪟 What a human sees when they point a browser at the rack."
     },

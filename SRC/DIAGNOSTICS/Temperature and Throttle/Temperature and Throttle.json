@@ -1,6 +1,8 @@
 {
   "Temperature_and_Throttle": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🌡️ SoC temperature, throttle flags, and undervoltage events — the Pi's three classic lies."
     },

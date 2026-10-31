@@ -1,6 +1,8 @@
 {
   "Fingerprint_and_Match": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🧬 Identify what is playing, or prove two paths carry the same content with a delay offset."
     },

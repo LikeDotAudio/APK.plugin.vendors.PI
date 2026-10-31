@@ -1,6 +1,8 @@
 {
   "BROKER": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "📮 The Pi is the message bus. Every ESP32 in the room publishes here, and APK.audio reads here."
     },

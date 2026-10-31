@@ -1,6 +1,8 @@
 {
   "Rate_Limits": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🚦 Protect a Pi-class host from a well-meaning polling loop."
     },

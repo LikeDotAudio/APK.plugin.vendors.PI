@@ -1,6 +1,8 @@
 {
   "AUDIO": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🎚️ The Pi is a real audio host: it can receive, measure, record, and originate."
     },

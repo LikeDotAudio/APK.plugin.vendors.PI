@@ -1,6 +1,8 @@
 {
   "FLEET": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🐝 The host's most important role: parent to every ESP32 in the building. Registry, provisioner, updater, and coroner."
     },

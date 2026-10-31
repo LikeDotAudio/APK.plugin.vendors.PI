@@ -1,6 +1,8 @@
 {
   "SSH_Keys": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🗝️ Key-only access, per-operator keys, no shared passwords, and a rotation plan."
     },

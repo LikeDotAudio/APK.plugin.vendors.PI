@@ -1,6 +1,8 @@
 {
   "Alarm_Rules": {
     "type": "OcaBin",
+    "schema_version": 1,
+    "phase": "planned",
     "description": {
       "En": "🚨 Threshold and state-machine rules that turn telemetry into a small number of actionable alarms."
     },
