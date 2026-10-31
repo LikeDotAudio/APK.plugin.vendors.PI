@@ -27,4 +27,3 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 ## Findings
 1. **Good — "write the reader first".** `apkaudio-ocabin` compiles every `*.json` in and refuses a manifest off-shape, off-root, outside the contract grammar, unversioned, without a `phase`, or colliding; and a folder without exactly one JSON named after it, or holding a stray file.
 2. **Done — runtime consumer (DA-04).** The OS Pi Node window (`POD.THIN/OS/Pi Node/`) walks the whole tree and draws every domain and module; every manifest is `"phase": "live"` with `implemented_by` naming it. What remains: no agent publishes the declared `BareMetal/PI/{host}` topics (there is no Bare Metal Pi agent in the tree).
-3. **Needs owner: push DATA.ESP32** so the pinned `apkaudio-ocabin` `rev` resolves from GitHub for a clone of this repo alone.
