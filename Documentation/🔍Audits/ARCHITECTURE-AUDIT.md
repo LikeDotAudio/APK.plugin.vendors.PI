@@ -11,7 +11,7 @@ The Raspberry Pi host-node description: 139 AES70-shaped `OcaBin` JSON manifests
 |---|---|---|
 | DATA.ESP32 / DATA.NTP / DATA.NETWORK | same `OcaBin` shape; same reader crate copied | Duplicate shared kernel |
 | Bus namespace `APK.audio/System/BareMetal/PI/{host}/…` | declared in every manifest's `Identity.fields.topic.lbl` — but nothing publishes or subscribes to it | Published Language (unimplemented) |
-| NODE.BareMetal `DOCS:verifier:LINKS` | mentions the namespace (docs checking) | — |
+| NODE.BareMetal `DOCS.verifier.LINKS` | mentions the namespace (docs checking) | — |
 | POD.THIN/OS (Pi Node window) | `OS/Pi Node/pi-node/read-pi-node.js` walks `SRC/` over OsApi `/api/os/fs` + `/api/os/file` (WEB.OsApi bakes `SRC/` at its checkout path) | Customer/Supplier: the window draws every manifest as declared |
 
 ## Scorecard
