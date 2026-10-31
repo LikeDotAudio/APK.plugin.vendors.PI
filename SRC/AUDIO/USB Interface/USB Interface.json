@@ -2,7 +2,8 @@
   "USB_Interface": {
     "type": "OcaBin",
     "schema_version": 1,
-    "phase": "planned",
+    "phase": "live",
+    "implemented_by": "PODS/POD.THIN/OS/Pi Node/pi-node/read-pi-node.js — the OS Pi Node window walks DATA.PI's tree (OsApi /api/os/fs + /api/os/file) and draws this manifest's name, interface, topic and phase. Nothing publishes the APK.audio/System/BareMetal/PI/{host} topics yet.",
     "description": {
       "En": "🔌 Class-compliant interfaces as inputs, with device-name-stable udev binding."
     },

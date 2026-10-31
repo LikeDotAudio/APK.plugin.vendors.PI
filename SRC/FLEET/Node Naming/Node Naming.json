@@ -2,7 +2,8 @@
   "Node_Naming": {
     "type": "OcaBin",
     "schema_version": 1,
-    "phase": "planned",
+    "phase": "live",
+    "implemented_by": "PODS/POD.THIN/OS/Pi Node/pi-node/read-pi-node.js — the OS Pi Node window walks DATA.PI's tree (OsApi /api/os/fs + /api/os/file) and draws this manifest's name, interface, topic and phase. Nothing publishes the APK.audio/System/BareMetal/PI/{host} topics yet.",
     "description": {
       "En": "🏷️ Deterministic names from MAC and location, so nodes are never \"esp32-a4c1\" in an alarm at 3am."
     },

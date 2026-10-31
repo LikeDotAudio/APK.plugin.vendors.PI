@@ -37,10 +37,14 @@ mod tests {
         assert_eq!(topic_root(), "APK.audio/System/BareMetal/PI/{host}");
     }
 
-    /// Declaration-only until something serves it: nothing publishes this
-    /// tree, so no manifest may claim to be live without naming who does.
+    /// Every manifest is consumed: the OS Pi Node window
+    /// (POD.THIN/OS/Pi Node/pi-node/read-pi-node.js) walks this whole tree, and
+    /// each manifest names it. A live manifest that named no consumer would
+    /// fail the shared reader; this holds the one name.
     #[test]
-    fn declared_not_served() {
-        assert!(read().unwrap().iter().all(|m| m.phase == Phase::Planned));
+    fn the_os_pi_node_window_is_named_as_the_consumer() {
+        let all = read().unwrap();
+        assert!(all.iter().all(|m| m.phase == Phase::Live));
+        assert!(all.iter().all(|m| m.implemented_by.as_deref().unwrap_or("").contains("OS/Pi Node/pi-node/read-pi-node.js")));
     }
 }
