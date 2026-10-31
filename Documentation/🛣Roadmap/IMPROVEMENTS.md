@@ -5,7 +5,7 @@ What this repo should change to meet the standard, most valuable first. Source: 
 
 | # | Improvement | Category | Effort (S/M/L) | Evidence |
 |---|---|---|---|---|
-| 1 | A runtime consumer for the PI manifests (or DA-04 accepting a declared, reader-checked description) — Waiting on handoff. | Boundary Integrity | M | README "Used by" |
+| 1 | A Pi agent that publishes the declared `APK.audio/System/BareMetal/PI/{host}/…` topics, so the Pi Node window can bind live values, not only the declared surface — needs owner (no Pi agent exists). | Boundary Integrity | L | every manifest's `Identity.topic` |
 | 2 | Push DATA.ESP32 so the pinned `rev` resolves standalone — needs owner. | Change management | S | `SRC/Cargo.toml` |
 
 Everything else from the audit is delivered — see [🌍Publishing/DELIVERY.md](../%F0%9F%8C%8DPublishing/DELIVERY.md).

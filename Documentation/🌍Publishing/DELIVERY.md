@@ -14,4 +14,5 @@ Not built, not baked into any image, not served; reference data read from a chec
 - **schema_version and no hand-kept count** — `schema_version: 1` in every manifest (reader refuses others); `EXPECTED_FILES = 139` replaced by the layout check; README no longer pins a count; crate 0.2.0.
 - **CI as one local command** — `cd SRC && cargo test --locked`, run by the root lane `.apk.scripts/check.sh data-readers`.
 - **DA-04 README part** — "Used by" now says "No runtime consumer — declaration-only"; the consumer itself waits on a handoff.
+- **Runtime consumer (DA-04)** — the OS Pi Node window (`PODS/POD.THIN/OS/Pi Node/pi-node/read-pi-node.js`, display `Pi Node`, kind `pinode`) walks the whole tree over OsApi and draws every domain and module; all 139 manifests flipped to `"phase": "live"` with `implemented_by` naming it; `the_os_pi_node_window_is_named_as_the_consumer` replaces `declared_not_served`, and the OS's `read-pi-node.test.js` reads all 139 off the checkout. WEB.OsApi bakes `SRC/` at its checkout path for the image.
 - **CC-02** — the marker is `phase`, not `status`; `check_state_words.py` 0 findings.
