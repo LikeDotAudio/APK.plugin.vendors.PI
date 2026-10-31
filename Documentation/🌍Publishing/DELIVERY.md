@@ -18,3 +18,4 @@ Not built, not baked into any image, not served; reference data read from a chec
 - **CC-02** — the marker is `phase`, not `status`; `check_state_words.py` 0 findings.
 - **Standalone build from GitHub** — Verified 2026-10-30: `git archive HEAD` of DATA.NTP, DATA.PI and DATA.NETWORK, extracted alone, `cargo test` resolves `apkaudio-ocabin` (DATA.ESP32 35cc7e5) and the contracts (sdk-v0.6) from GitHub and passes (2 / 2 / 3).
 - **DA-04 runtime consumer** — verified: `POD.THIN/OS/Pi Node/pi-node/read-pi-node.js` walks `SRC/` over OsApi and draws every module (peer 72eb094); `node --test OS/Pi Node/pi-node/read-pi-node.test.js` passes.
+- **Reader pinned by release tag** — `apkaudio-ocabin` now comes from DATA.ESP32 `tag = "esp32-v0.2.0"` (was `rev = "35cc7e5…"`). Verified: `git archive HEAD` with the new Cargo.toml, extracted alone, no lockfile: `cargo test` resolves `apkaudio-ocabin` at `esp32-v0.2.0#06e33527` from GitHub and passes; the monorepo build passes too.
