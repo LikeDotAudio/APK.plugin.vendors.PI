@@ -6,6 +6,11 @@ Not built, not baked into any image, not served; reference data read from a chec
 
 **Not automated:** no CI runs the reader, no service consumes the files, no live URL.
 
+## Delivered 2026-10-31: portable file names (no `:` `|` or case twins)
+
+- The monorepo now checks out on Windows and macOS: no tracked name holds `<>:"|?*`, a trailing dot or space, a device name or a case-only twin. Colon folders became dot folders (the POD.x convention).
+- References to the renamed folders updated (`Baremetal.Manager`, `DOCS.verifier.LINKS`). Docs/comments only, no behaviour change.
+
 ## Delivered from the 2026-10-30 audit
 
 - **One shared reader** — `build.rs` + `src/lib.rs` call `apkaudio-ocabin` (DATA.ESP32 `SRC/ocabin`, by `rev`); this crate names only `TREE` (`PI`, `{host}`), and now also validates every topic through the contract (`topics::parse`, root from `topics::baremetal("PI", [])`) — all 139 pass. Verified: `cd SRC && cargo test --locked` (2 pass; local patch → local ocabin + contracts 0.2.0) and the root lane `.apk.scripts/check.sh data-readers`; a standalone copy with no patch builds against `sdk-v0.5` and passes.
