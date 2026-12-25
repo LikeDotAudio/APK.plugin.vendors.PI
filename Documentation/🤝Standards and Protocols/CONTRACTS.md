@@ -34,3 +34,15 @@ No subscriber exists for the `Control` topics.
 ## Dependencies
 
 `apkaudio-contracts` tag `sdk-v2.5`, `apkaudio-ocabin` tag `esp32-v2.5.0` (`SRC/Cargo.toml`).
+
+## Extra keys and widgets
+
+`control_rule` also holds `observed_only`, `controllable_because` and `observed_only_because` (`SRC/PI.json`). Widgets: `_Label`, `_ValueBox`, `_SmartToggle`, `_GuiActuator`, and `_SmartMeter` (`level`) in three modules. All 139 manifests are `live`: 132 name `read-pi-node.js` and 7 name `PLUGIN.DESKTOP_MONITOR` in `implemented_by`. "Live" here means that a program reads the manifest. Only the 7 topics of `SERVED` have a publisher.
+
+The text of `SRC/PI.json` `implemented_by` says that nothing publishes the `PI/{host}` topics. That text is out of date for the seven served topics.
+
+## Audit coverage
+
+Read for this audit (comment-only and blank lines and test modules skipped): `README.md`, `SRC/Cargo.toml`, `SRC/src/{lib,main}.rs`, `SRC/PI.json` (in part). A script read all 139 manifests for keys, widget types, headers, phases and topics.
+
+Not read line by line: the other 138 manifest JSON files (bulk data), `SRC/build.rs`, `SRC/.gitignore`, `SRC/Cargo.lock`, test modules.
