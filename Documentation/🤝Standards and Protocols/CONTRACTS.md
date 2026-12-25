@@ -1,5 +1,7 @@
 # Contracts — DATA.PI
 
+Every entry, one by one: [Manifest tables](COMMAND-TABLES.md).
+
 ← [Wiki home](../README.md)
 
 ## Manifest file format
