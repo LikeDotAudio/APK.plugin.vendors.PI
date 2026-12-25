@@ -6,7 +6,10 @@ Ecosystem rules are cited, not copied: [Data handoff](../../../../../../Document
 
 | Principle | Kept by | Where it breaks |
 |---|---|---|
-| **Data, not a container.** No `Docker/`; the reader crate is the only code. | the tree, `SRC/src/lib.rs` | — |
-| **The tree is the taxonomy, shared with ESP32.** Domain → module → one JSON named after its folder, the same `OcaBin`/`OcaBlock` shape as `DATA.ESP32`, so a Pi and an ESP32 read the same way. | `SRC/PI.json`, `SRC/<DOMAIN>/<DOMAIN>.json`, `SRC/<DOMAIN>/<Module>/<Module>.json` | — |
-| **Every module names its interface and topic** in its `Identity` block. | each module file | — |
-| **Described is not implemented.** | — | Only the reader crate reads them; no running service consumes them (`POD.THIN/OS/system/pipeline.json` only places the folder, at `PODS/POD.THICK/DATA/DATA.PI/SRC`) |
+| **Data, not a container.** | no `Docker/`; `SRC/src/lib.rs` is the only code | — |
+| **The tree is the taxonomy, shared with ESP32.** Domain, module, one JSON named after its folder. | `SRC/PI.json`, `SRC/<DOMAIN>/…` | — |
+| **Every module names its interface and topic.** | each `Identity` block | — |
+| **A button needs an owner.** `Control` only where APK.audio owns the service. | `SRC/PI.json` `control_rule` | No program subscribes to any `Control` topic |
+| **Described is not implemented.** | `implements: null`; `control_rule` states the count | `phase: live` is set on all manifests, although only seven have a publisher; the other names are the window that reads them |
+| **A publisher publishes only what the manifest names.** | `PLUGIN.DESKTOP_MONITOR/SRC/src/pi.rs` `SERVED` | — |
+| **One reader for every DATA tree.** | `SRC/Cargo.toml` pins `apkaudio-ocabin` | A rule change needs a new tag and a bump here |

@@ -21,12 +21,12 @@ Check: `python3 -c 'import json,glob; [json.load(open(f)) for f in glob.glob("SR
 `build.rs` is one call, `apkaudio_ocabin::build::compile_manifests()`; `src/lib.rs` names only the tree
 (`TREE`: target `PI`, placeholder `{host}`) and calls the shared reader `apkaudio-ocabin`, which lives in
 DATA.ESP32 (`SRC/ocabin`) — see DATA.ESP32's ARCHITECTURE.md "The shared reader". This crate takes it by
-`git = "https://github.com/LikeDotAudio/APK.plugin.modules.ESP32", tag = "esp32-v0.3.2"` (DATA.ESP32's release
-tag); the contracts come from APK.plugin.SDK `tag = "sdk-v0.7"`, the tag that ocabin builds on. In the monorepo a
+`git = "https://github.com/LikeDotAudio/APK.plugin.modules.ESP32", tag = "esp32-v2.5.0"` (DATA.ESP32's release
+tag); the contracts come from APK.plugin.SDK `tag = "sdk-v2.5"`, the tag that ocabin builds on. In the monorepo a
 locally generated, git-excluded `SRC/.cargo/config.toml` patches both to the local checkout, so `cargo test`
 here builds the reader and contracts being edited. The root is built from the contract
 (`topics::baremetal("PI", [])` + `/{host}`) and every topic is checked with `topics::parse`. Each manifest
 carries `schema_version: 1` and `phase` (`live` here, `implemented_by` the OS Pi Node window
-`POD.THIN/OS/Pi Node/pi-node/read-pi-node.js`, which walks the whole tree over OsApi; no agent
-publishes the `BareMetal/PI/{host}` topics yet). The layout check
+`POD.THIN/OS/Pi Node/pi-node/read-pi-node.js`, which walks the whole tree over OsApi; `PLUGIN.DESKTOP_MONITOR` publishes seven
+of the `BareMetal/PI/{host}` topics). The layout check
 (one JSON per folder, named after it; no stray files) replaced the hand-kept count.
